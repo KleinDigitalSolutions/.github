@@ -1,44 +1,37 @@
 # KleinDigitalSolutions
 
-We build AI-native products, workflow systems, and production-minded software.
+KleinDigitalSolutions builds AI-native products, workflow systems, and production-minded software.
 
-KleinDigitalSolutions focuses on software that sits between product strategy, full-stack engineering, automation, and operational clarity. We are interested in systems that solve real workflow problems, not just surface-level AI demos.
+The focus is on software that sits between product strategy, full-stack engineering, automation, and operational clarity. The goal is not surface-level AI demos, but systems that solve real workflow problems and hold up in actual use.
 
-## What We Build
+## Focus
 
 - AI-native workflow products
 - founder and venture tooling
+- multi-tenant SaaS systems
 - operational software with clear state and approvals
-- web platforms with strong product UX
-- applied AI systems for real business processes
+- product-grade web applications
 
-## How We Think
-
-- product-first engineering
-- human-in-the-loop where control matters
-- visible system state over hidden automation
-- pragmatic shipping over noise
-- software that feels like a product, not a prototype
-
-## Selected Projects
+## Selected Work
 
 ### The Forge
 
-Community venture studio platform for solo founders and small teams.
+AI-supported SaaS platform for founder workflows and venture operations.
 
-- venture workspaces for brand, legal, marketing, and sourcing
-- AI-augmented workflows across product and operations
-- built with Next.js, TypeScript, Prisma, and React
+- 66 app pages and 176 API endpoints
+- multi-tenancy with PostgreSQL and Row-Level Security
+- Stripe billing, credits, subscriptions, and webhooks
+- full-stack implementation across product, backend, and operations
 
 [KleinDigitalSolutions/the-forge-community](https://github.com/KleinDigitalSolutions/the-forge-community)
 
 ### SignalOS
 
-AI-native operating layer for complex, high-stakes workflows.
+Portfolio project for an AI-native operating layer around complex, high-stakes workflows.
 
-- approvals, bottlenecks, audit visibility, and operational state
-- built to show system thinking beyond chatbot-style interfaces
-- focused on real workflow structure and governance
+- workflow state, approvals, bottlenecks, and audit visibility
+- product and system design beyond chatbot-style interfaces
+- focused on operational clarity, governance, and real workflow structure
 
 [KleinDigitalSolutions/SignalOS-Portfolio](https://github.com/KleinDigitalSolutions/SignalOS-Portfolio)
 
@@ -52,28 +45,28 @@ Digital product and website work around AI, automation, and intelligent systems.
 
 [KleinDigitalSolutions/dreamtelligence.de](https://github.com/KleinDigitalSolutions/dreamtelligence.de)
 
-### Gemma-Agent
+### AgentONE
 
-Local coding agent with interchangeable model backend.
+Agent-oriented engineering project focused on tool-enabled automation and developer workflows.
 
-- local-first agent tooling
-- OpenAI-compatible and Ollama-style model integration
-- practical developer automation
+- local and remote model integration
+- tool execution flows and automation-oriented architecture
+- practical work around AI-assisted engineering environments
 
-[KleinDigitalSolutions/Gemma-Agent](https://github.com/KleinDigitalSolutions/Gemma-Agent)
+[KleinDigitalSolutions/AgentONE](https://github.com/KleinDigitalSolutions/AgentONE)
 
 ## Stack
 
-`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `Prisma` `Postgres` `Tailwind` `AI SDKs`
+`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `PostgreSQL` `Prisma` `Stripe` `Docker` `AI SDKs`
 
-## Focus Areas
+## Principles
 
-- AI product engineering
-- workflow and system design
-- founder tooling
-- automation and internal tools
-- product-grade frontend execution
+- product-first engineering
+- visible system state over hidden automation
+- human-in-the-loop where control matters
+- pragmatic shipping over noise
+- software that feels like a product, not a prototype
 
 ## Contact
 
-If you are building AI products, workflow platforms, or operational software, connect with us through GitHub.
+For AI products, workflow platforms, or operational software, reach out through GitHub.
