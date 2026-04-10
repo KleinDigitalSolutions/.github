@@ -51,19 +51,21 @@ Agent-oriented engineering project focused on tool-enabled automation and develo
 
 - local and remote model integration
 - tool execution flows and automation-oriented architecture
-- practical work around AI-assisted engineering environments
+- practical work around AI-assisted engineering and security-oriented testing workflows
+- designed for defensive use in controlled environments
 
 [KleinDigitalSolutions/AgentONE](https://github.com/KleinDigitalSolutions/AgentONE)
 
 ## Stack
 
-`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `PostgreSQL` `Prisma` `Stripe` `Docker` `AI SDKs`
+`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `PostgreSQL` `Prisma` `Stripe` `Docker` `Vercel` `Modal` `Supabase` `AI SDKs`
 
 ## Principles
 
 - product-first engineering
 - visible system state over hidden automation
 - human-in-the-loop where control matters
+- security-conscious product and workflow design
 - pragmatic shipping over noise
 - software that feels like a product, not a prototype
 
