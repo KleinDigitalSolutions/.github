@@ -1,80 +1,55 @@
 # KleinDigitalSolutions
 
-Dreamtelligence is the studio and product layer behind KleinDigitalSolutions.
+Dreamtelligence is the digital studio behind KleinDigitalSolutions.
 
-We build digital systems that are meant to perform in day-to-day use: high-performance websites, web apps, SaaS platforms, workflow automation, and AI-powered software.
+We design and build websites, web applications, SaaS platforms, and AI-supported workflow systems for real business use.
 
-Based in Dortmund. Working across NRW and remote throughout DACH.
+Dortmund · NRW · Remote DACH
 
-Website: [dreamtelligence.de](https://www.dreamtelligence.de)
+[Website](https://www.dreamtelligence.de) · [E-Mail](mailto:info@dreamtelligence.de)
 
-## Focus
+## Services
 
-- custom websites and web applications
-- scalable SaaS platforms and internal tools
-- AI workflows, chatbots, and automation systems
-- API integrations and operational software
-- performance, UX, and conversion-oriented product engineering
+| Area | Focus |
+| --- | --- |
+| Websites | Custom websites with strong performance, clear UX, and conversion-focused structure |
+| Web Apps | Product-grade applications for internal operations and customer-facing workflows |
+| SaaS | Scalable platforms with clear state, permissions, and operational logic |
+| AI Workflows | Automation, chatbots, integrations, and AI-supported business processes |
 
-## What We Build
+## Selected Work
 
 ### Dreamtelligence
 
-Web development and automation studio for modern digital products.
+Website and product platform for web development, automation, and AI services.
 
-- performant websites and conversion-focused frontend work
-- AI workflows and business automation
-- SaaS platforms and custom software solutions
-- WhatsApp, CRM, API, and workflow integrations
-- delivery for Dortmund, NRW, and remote DACH clients
-
-[KleinDigitalSolutions/dreamtelligence.de](https://github.com/KleinDigitalSolutions/dreamtelligence.de)
+[Repository](https://github.com/KleinDigitalSolutions/dreamtelligence.de)
 
 ### The Forge
 
 AI-supported SaaS platform for founder workflows and venture operations.
 
-- multi-tenant product architecture
-- operational workflows with clear state and approvals
-- full-stack implementation across product, backend, and billing
-
-[KleinDigitalSolutions/the-forge-community](https://github.com/KleinDigitalSolutions/the-forge-community)
+[Repository](https://github.com/KleinDigitalSolutions/the-forge-community)
 
 ### SignalOS
 
-Portfolio system around structured, high-stakes workflow software.
+Concept and portfolio system for structured, high-stakes workflow software.
 
-- governance, approvals, and workflow visibility
-- AI-native product thinking beyond chat-style interfaces
-- operational clarity as a product constraint
-
-[KleinDigitalSolutions/SignalOS-Portfolio](https://github.com/KleinDigitalSolutions/SignalOS-Portfolio)
+[Repository](https://github.com/KleinDigitalSolutions/SignalOS-Portfolio)
 
 ### AgentONE
 
-Agent-oriented engineering project focused on tool-enabled automation.
+Agent-oriented engineering project focused on tool-driven automation workflows.
 
-- local and remote model integration
-- automation-oriented CLI and workflow design
-- practical work around controlled AI-assisted engineering
+[Repository](https://github.com/KleinDigitalSolutions/AgentONE)
 
-[KleinDigitalSolutions/AgentONE](https://github.com/KleinDigitalSolutions/AgentONE)
+## Approach
 
-## Stack
-
-`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `PostgreSQL` `Prisma` `Supabase` `Stripe` `Docker` `Vercel` `Cloudflare` `n8n` `Zapier` `AI SDKs`
-
-## Principles
-
-- build products that hold up under real use
-- prefer clear workflow state over black-box automation
-- use AI where it improves throughput, not where it adds noise
-- combine product design, engineering, and operations in one system
-- ship practical software, not demoware
+- clear product thinking over feature noise
+- visible workflow state over hidden complexity
+- practical AI where it improves throughput and control
+- systems designed for long-term maintainability
 
 ## Contact
 
-For websites, SaaS products, workflow systems, or AI automation:
-
-- Website: [www.dreamtelligence.de](https://www.dreamtelligence.de)
-- E-Mail: [info@dreamtelligence.de](mailto:info@dreamtelligence.de)
+For websites, SaaS products, workflow software, or AI automation, visit [dreamtelligence.de](https://www.dreamtelligence.de) or write to [info@dreamtelligence.de](mailto:info@dreamtelligence.de).
