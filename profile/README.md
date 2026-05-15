@@ -17,26 +17,6 @@ Dortmund · NRW · Remote DACH
 | SaaS | Scalable platforms with clear state, permissions, and operational logic |
 | AI Workflows | Automation, chatbots, integrations, and AI-supported business processes |
 
-## Selected Work
-
-
-### The Forge
-
-AI-supported SaaS platform for founder workflows and venture operations.
-
-[Repository](https://github.com/KleinDigitalSolutions/the-forge-community)
-
-### SignalOS
-
-Concept and portfolio system for structured, high-stakes workflow software.
-
-[Repository](https://github.com/KleinDigitalSolutions/SignalOS-Portfolio)
-
-### AgentONE
-
-Agent-oriented engineering project focused on tool-driven automation workflows.
-
-[Repository](https://github.com/KleinDigitalSolutions/AgentONE)
 
 ## Approach
 
