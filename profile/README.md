@@ -19,11 +19,6 @@ Dortmund · NRW · Remote DACH
 
 ## Selected Work
 
-### Dreamtelligence
-
-Website and product platform for web development, automation, and AI services.
-
-[Repository](https://github.com/KleinDigitalSolutions/dreamtelligence.de)
 
 ### The Forge
 
