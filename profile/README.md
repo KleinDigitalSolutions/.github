@@ -1,6 +1,4 @@
-# KleinDigitalSolutions
-
-Dreamtelligence is the digital studio behind KleinDigitalSolutions.
+# Dreamtelligence
 
 We design and build websites, web applications, SaaS platforms, and AI-supported workflow systems for real business use.
 
