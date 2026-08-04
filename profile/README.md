@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 Dreamtelligence
+#  Dreamtelligence
 
 **We design and build websites, web applications, SaaS platforms, and AI-supported workflow systems for real business use.**
 
@@ -25,14 +25,14 @@
 | **SaaS** | Scalable platforms with clear state, permissions, and operational logic |
 | **AI Workflows** | Automation, chatbots, integrations, and AI-supported business processes |
 
-## 🎯 Approach
+##  Approach
 
-- ✅ Clear product thinking over feature noise
-- ✅ Visible workflow state over hidden complexity
-- ✅ Practical AI where it improves throughput and control
-- ✅ Systems designed for long-term maintainability
+-  Clear product thinking over feature noise
+-  Visible workflow state over hidden complexity
+-  Practical AI where it improves throughput and control
+-  Systems designed for long-term maintainability
 
-## 📬 Contact
+##  Contact
 
 For websites, SaaS products, workflow software, or AI automation:
 
